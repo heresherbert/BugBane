@@ -156,3 +156,8 @@ fonttools==4.68.0                        # 2026-11-15 owner approved: eval of co
 pymobiledevice3==11.50.2                 # 2026-11-15 owner approved: flags are a docstring mention of exec and a Popen in the upstream docs-recording script, neither used by BugBane
 sslpsk-pmd3==1.2.2                       # 2026-11-15 owner approved: OpenSSL PSK binding for pairing; wheel ships its C source, the .so links only libSystem
 pymobiledevice3==11.57.0                 # 2026-11-24 owner approved: flag is git/hdiutil calls in misc/ddi_services.py, an upstream maintainer script nothing imports; no other new spawns or network calls in the diff
+apple-symbols==0.0.5                     # 2026-12-14 owner approved: new: doronz88, verified from doronz88/apple-symbols; runs `ipsw` for symbolication, no network code found
+symbolicator-server==0.7.0               # 2026-12-14 owner approved: new: netanelc305, no attestation; server/client (localhost default) used only to name report frames
+av==19.0.2                               # 2026-12-14 owner approved: new bundled FFmpeg libraries; locked for non-macOS only
+fonttools==4.69.1                        # 2026-12-14 owner approved: one new compiled module (varLib/avar); dev-only
+sigstore==4.6.0                          # 2026-12-14 owner approved: entry_points.txt whitespace only; dev-only

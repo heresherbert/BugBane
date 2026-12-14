@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.83 (2026-12-14)
+
+### Changed
+
+- pymobiledevice3 11.57.0 → 11.71.0, with two new packages it needs (apple-symbols, symbolicator-server); pyasn1
+  and pyopenssl are no longer included.
+- MVT 2026.11.2 → 2026.11.30.
+- av 19.0.2 (locked for non-macOS platforms; replaces the withdrawn 18.1.0).
+- Development tools: uv 0.13.13, pypi-attestations 0.0.32, sigstore 4.6.0, fontTools 4.69.1.
+
 ## 0.82 (2026-11-24)
 
 ### Fixed
